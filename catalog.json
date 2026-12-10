@@ -1,0 +1,23 @@
+{
+  "anime": [
+    {
+      "title": "Demo Anime One",
+      "genre": "Action",
+      "description": "Yahan apni series ka description likho.",
+      "poster": "https://picsum.photos/seed/ani1/400/600",
+      "episodes": [
+        { "title": "Episode 1", "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8" },
+        { "title": "Episode 2", "url": "https://storage.googleapis.com/exoplayer-test-media-0/BigBuckBunny_320x180.mp4" }
+      ]
+    },
+    {
+      "title": "Demo Anime Two",
+      "genre": "Fantasy",
+      "description": "Doosri series ka description.",
+      "poster": "https://picsum.photos/seed/ani2/400/600",
+      "episodes": [
+        { "title": "Episode 1", "url": "https://storage.googleapis.com/exoplayer-test-media-0/BigBuckBunny_320x180.mp4" }
+      ]
+    }
+  ]
+}
