@@ -6,7 +6,7 @@
       "description": "The Ambience in the Shadow is an atmospheric visual journey through light and darkness, where every shadow adds mood and mystery. Best experienced with headphones in a dim roomlikho.",
       "poster": "https://picsum.photos/seed/ani1/400/600",
       "episodes": [
-        { "title": "Episode 1", "url": "https://player.mediadelivery.net/play/839730/a4bc8684-47b8-4e91-803b-33e5d5f7ebc9" },
+        { "title": "Episode 1", "url": "https://player.mediadelivery.net/play/839730/a4bc8684-47b8-4e91-803b-33e5d5f7ebc9.mp4" },
         { "title": "Episode 2", "url": "https://storage.googleapis.com/exoplayer-test-media-0/BigBuckBunny_320x180.mp4" }
       ]
     },
